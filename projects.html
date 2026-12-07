@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Projects | Ananya Das</title>
+  <meta name="description" content="Selected ML and AI research projects by Ananya Das: EEG Schizophrenia Detection, TabDDPM Diabetes Prediction, Distress Language Classifier, ASTRA-HEALTH (NASA Space Apps 2026), and Super Mario Bros. PPO RL Agent.">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <div class="bg-grid-3d" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="./index.html">
+        <span class="brand__cube" aria-hidden="true">AD</span>
+        <span>Ananya Das</span>
+      </a>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">Home</a></li>
+          <li><a class="nav-link" href="./education.html">Education</a></li>
+          <li><a class="nav-link" href="./experience.html">Experience</a></li>
+          <li><a class="nav-link" href="./projects.html" aria-current="page">Projects</a></li>
+          <li><a class="nav-link" href="./resume.html">Resume</a></li>
+          <li><a class="nav-link" href="./connect.html">Connect</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button">Light Lab</button>
+        <button
+          id="nav-toggle"
+          class="icon-btn nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main container">
+    <section class="hero-stage" aria-labelledby="main-content">
+      <div>
+        <span class="eyebrow">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Selected Research &amp; Engineering Works
+        </span>
+        <h1 id="main-content" tabindex="-1">
+          Interactive 3D <span class="gradient-text">Project Showcase</span>
+        </h1>
+        <p class="lead">
+          Explore five research and engineering systems across biomedical signal processing, synthetic tabular diffusion,
+          calibrated NLP, offline space-health monitoring, and convolutional reinforcement learning.
+        </p>
+      </div>
+
+      <div class="canvas-card canvas-card--compact" aria-label="Interactive 3D double helix tensor visualization">
+        <canvas class="scene-3d" data-scene="helix" aria-hidden="true"></canvas>
+        <div class="canvas-hud">
+          <span class="canvas-hud__badge">3D Tensor Helix</span>
+          <button class="canvas-hud__btn" type="button" data-motion-toggle>Pause 3D Motion</button>
+        </div>
+        <div class="canvas-hud canvas-hud--bottom">
+          <span class="canvas-hud__badge">5 Flagship Systems</span>
+          <span class="canvas-hud__badge">Drag to rotate</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="catalog-heading">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 1rem;">
+        <h2 id="catalog-heading">Project Catalog</h2>
+        <p id="filter-status" role="status" aria-live="polite" style="font-size: 0.9rem;">Showing all 5 projects</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects by domain">
+        <button class="filter-pill" type="button" aria-pressed="true" data-filter="all">All (5)</button>
+        <button class="filter-pill" type="button" aria-pressed="false" data-filter="biomedical">Biomedical &amp; Health (3)</button>
+        <button class="filter-pill" type="button" aria-pressed="false" data-filter="nlp">NLP &amp; Safety (1)</button>
+        <button class="filter-pill" type="button" aria-pressed="false" data-filter="rl">Reinforcement Learning (1)</button>
+      </div>
+
+      <div class="grid-2 card-3d-stage" data-reveal>
+        <!-- Project 1 -->
+        <article class="card-3d" data-category="biomedical">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem;">
+            <span class="tag tag--accent card-3d__layer-sm">Biomedical Signal Processing</span>
+            <span class="tag tag--teal card-3d__layer-sm">86.90% Acc · 93.3% Recall</span>
+          </div>
+          <h3 class="card-3d__layer-md">EEG Schizophrenia Detection System</h3>
+          <p>
+            Extracted 448 multimodal biomarkers from 16-channel EEG recordings (84 subjects) across time, frequency, and entropy domains
+            with leak-free subject-level 5-fold GroupKFold validation and SHAP interpretation.
+          </p>
+          <ul class="tag-list" role="list">
+            <li class="tag">16-Ch EEG</li>
+            <li class="tag">GroupKFold</li>
+            <li class="tag">SVM (Soft Voting)</li>
+            <li class="tag">XGBoost</li>
+            <li class="tag">SHAP</li>
+          </ul>
+          <div class="btn-row" style="margin-block-start: auto;">
+            <button class="btn btn--primary" type="button" data-open-project="eeg">
+              Inspect 3D Architecture &amp; Sandbox
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card-3d" data-category="biomedical">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem;">
+            <span class="tag tag--violet card-3d__layer-sm">Clinical ML &amp; Diffusion</span>
+            <span class="tag tag--teal card-3d__layer-sm">Manuscript Under Review</span>
+          </div>
+          <h3 class="card-3d__layer-md">Diffusion-Augmented Hybrid Optimisation Model for Diabetes Prediction</h3>
+          <p>
+            Benchmarked Logistic Regression, Random Forest, SVM, and XGBoost (86.45% acc, 82.33% ROC-AUC baseline), explored TabDDPM
+            synthetic augmentation and hybrid metaheuristic optimisation, and built a Streamlit demo interface.
+          </p>
+          <ul class="tag-list" role="list">
+            <li class="tag">Python</li>
+            <li class="tag">XGBoost</li>
+            <li class="tag">TabDDPM</li>
+            <li class="tag">SHAP</li>
+            <li class="tag">Streamlit</li>
+          </ul>
+          <div class="btn-row" style="margin-block-start: auto;">
+            <button class="btn btn--primary" type="button" data-open-project="diabetes">
+              Inspect Benchmarks &amp; Pipeline
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card-3d" data-category="nlp">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem;">
+            <span class="tag tag--accent card-3d__layer-sm">NLP &amp; Responsible AI</span>
+            <span class="tag tag--violet card-3d__layer-sm">Calibrated Abstention</span>
+          </div>
+          <h3 class="card-3d__layer-md">Distress Language Classifier</h3>
+          <p>
+            End-to-end NLP pipeline on anonymised Dreaddit posts comparing TF-IDF Logistic Regression, calibrated Linear SVM,
+            Random Forest, and Naive Bayes with confidence-based abstention, token explanations, and non-diagnostic safeguards.
+          </p>
+          <ul class="tag-list" role="list">
+            <li class="tag">Python</li>
+            <li class="tag">scikit-learn</li>
+            <li class="tag">FastAPI</li>
+            <li class="tag">React</li>
+            <li class="tag">NLP</li>
+          </ul>
+          <div class="btn-row" style="margin-block-start: auto;">
+            <button class="btn btn--primary" type="button" data-open-project="distress">
+              Try Confidence Threshold Simulator
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="card-3d" data-category="biomedical">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem;">
+            <span class="tag tag--teal card-3d__layer-sm">NASA Space Apps Challenge 2026</span>
+            <span class="tag tag--accent card-3d__layer-sm">17 Health-Risk Domains</span>
+          </div>
+          <h3 class="card-3d__layer-md">ASTRA-HEALTH</h3>
+          <p>
+            Offline-capable astronaut health-monitoring prototype featuring trend visualisation, hazard monitoring, and risk assessment
+            using Random Forest, Logistic Regression, and Decision Tree models with 5-fold cross-validation.
+          </p>
+          <ul class="tag-list" role="list">
+            <li class="tag">React</li>
+            <li class="tag">Vite</li>
+            <li class="tag">FastAPI</li>
+            <li class="tag">SQLite</li>
+            <li class="tag">scikit-learn</li>
+          </ul>
+          <div class="btn-row" style="margin-block-start: auto;">
+            <button class="btn btn--primary" type="button" data-open-project="astra">
+              Inspect 17-Domain Telemetry Stack
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="card-3d" data-category="rl">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem;">
+            <span class="tag tag--violet card-3d__layer-sm">Reinforcement Learning</span>
+            <span class="tag tag--teal card-3d__layer-sm">100,000+ Timesteps</span>
+          </div>
+          <h3 class="card-3d__layer-md">Super Mario Bros. RL Agent</h3>
+          <p>
+            CNN-based PPO reinforcement learning pipeline trained from raw game frames using a 7-action controller,
+            grayscale resizing, frame skipping, 4-frame stacking, TensorBoard logging, and OpenCV evaluation.
+          </p>
+          <ul class="tag-list" role="list">
+            <li class="tag">PyTorch</li>
+            <li class="tag">Stable-Baselines3 (PPO)</li>
+            <li class="tag">Gymnasium</li>
+            <li class="tag">OpenCV</li>
+            <li class="tag">TensorBoard</li>
+          </ul>
+          <div class="btn-row" style="margin-block-start: auto;">
+            <button class="btn btn--primary" type="button" data-open-project="mario">
+              Inspect PPO Frame-Stack Pipeline
+            </button>
+            <a class="btn btn--secondary" href="https://github.com/ananyadas1803git" target="_blank" rel="noopener noreferrer">
+              GitHub Profile
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Native Accessible Modal Dialog for Deep-Dive & Interactive Simulators -->
+  <dialog id="project-modal" class="modal-3d" closedby="any" aria-labelledby="modal-title">
+    <div class="modal-3d__header">
+      <div>
+        <span id="modal-tag" class="tag tag--accent">Research Deep-Dive</span>
+        <h2 id="modal-title" style="margin-block-start: 0.5rem;">Project Title</h2>
+      </div>
+      <form method="dialog">
+        <button class="icon-btn" type="submit" aria-label="Close project details dialog">Close ✕</button>
+      </form>
+    </div>
+    <div id="modal-body" class="modal-3d__body"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <strong>Ananya Das</strong> · Bhubaneswar, India ·
+        <a href="mailto:ananya.das1803@gmail.com">ananya.das1803@gmail.com</a>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./education.html">Education</a></li>
+          <li><a href="./experience.html">Experience</a></li>
+          <li><a href="./resume.html">Resume</a></li>
+          <li><a href="./connect.html">Connect</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module">
+    const filterButtons = document.querySelectorAll("[data-filter]");
+    const projectCards = document.querySelectorAll("[data-category]");
+    const filterStatus = document.getElementById("filter-status");
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const cat = btn.dataset.filter;
+        filterButtons.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+        let visible = 0;
+        projectCards.forEach((card) => {
+          const match = cat === "all" || card.dataset.category === cat;
+          card.hidden = !match;
+          if (match) visible += 1;
+        });
+        filterStatus.textContent = `Showing ${visible} ${visible === 1 ? "project" : "projects"}`;
+      });
+    });
+
+    const modal = document.getElementById("project-modal");
+    const modalTag = document.getElementById("modal-tag");
+    const modalTitle = document.getElementById("modal-title");
+    const modalBody = document.getElementById("modal-body");
+
+    const PROJECTS = {
+      eeg: {
+        tag: "Biomedical Signal Processing · ML · XAI",
+        title: "EEG Schizophrenia Detection System",
+        overview: "Extracts 448 multimodal biomarkers from 16-channel EEG (84 subjects) across time, frequency, and entropy domains, validated via leak-free subject-level 5-fold GroupKFold.",
+        highlights: [
+          "Tuned SVM with soft probability voting: 86.90% patient-level accuracy, 93.3% recall.",
+          "XGBoost segment-level performance: 81.35% accuracy, 0.8874 ROC-AUC.",
+          "SHAP attribution identifies key predictive channels and spectral/entropy biomarkers."
+        ],
+        renderInteractive(container) {
+          const box = document.createElement("div");
+          box.className = "stat-tile";
+          box.innerHTML = `
+            <h3>Interactive Biomarker Domain Explorer (448 Features)</h3>
+            <div class="filter-bar" role="group" aria-label="EEG biomarker domains" style="margin-block: 0.75rem;">
+              <button class="filter-pill" type="button" aria-pressed="true" data-dom="time">Time Domain</button>
+              <button class="filter-pill" type="button" aria-pressed="false" data-dom="freq">Frequency Domain</button>
+              <button class="filter-pill" type="button" aria-pressed="false" data-dom="entropy">Entropy Domain</button>
+            </div>
+            <p id="eeg-dom-text" style="font-size: 0.92rem;">
+              <strong>Time-Domain Biomarkers:</strong> Captures statistical moments, Hjorth activity/mobility/complexity, and temporal amplitude dynamics across 16 EEG channels.
+            </p>
+          `;
+          const copy = {
+            time: "Time-Domain Biomarkers: Captures statistical moments, amplitude dynamics, and waveform morphology across 16 EEG channels.",
+            freq: "Frequency-Domain Biomarkers: Quantifies spectral band power distribution (delta, theta, alpha, beta, gamma) and spectral ratios linked to cortical synchrony.",
+            entropy: "Entropy-Domain Biomarkers: Measures signal irregularity and nonlinear complexity across channels to complement linear spectral descriptors."
+          };
+          const domBtns = box.querySelectorAll("[data-dom]");
+          const domText = box.querySelector("#eeg-dom-text");
+          domBtns.forEach((b) => {
+            b.addEventListener("click", () => {
+              domBtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+              domText.textContent = copy[b.dataset.dom];
+            });
+          });
+          container.append(box);
+        }
+      },
+      diabetes: {
+        tag: "Python · XGBoost · TabDDPM · SHAP",
+        title: "Diffusion-Augmented Hybrid Optimisation Model for Diabetes Prediction",
+        overview: "Benchmarks Logistic Regression, Random Forest, SVM, and XGBoost on clinical and demographic features, pairing TabDDPM synthetic data augmentation with hybrid metaheuristic optimisation and a Streamlit interface.",
+        highlights: [
+          "Default XGBoost baseline achieved 86.45% accuracy and 82.33% ROC-AUC.",
+          "Evaluated TabDDPM (diffusion-based), SMOTE, and ADASYN for class-imbalance handling.",
+          "Optimised XGBoost via Tuna Swarm & Honey Badger algorithms; manuscript currently under review."
+        ],
+        renderInteractive(container) {
+          const box = document.createElement("div");
+          box.className = "stat-tile";
+          box.innerHTML = `
+            <h3>Pipeline Stage Summary</h3>
+            <p style="font-size: 0.92rem; margin-block-start: 0.4rem;">
+              <strong>Preprocessing → RFE → TabDDPM / SMOTE / ADASYN → Tuna Swarm &amp; Honey Badger XGBoost → SHAP + Streamlit Demo</strong>
+            </p>
+            <div class="bar-row" style="margin-block-start: 0.75rem;">
+              <div class="bar-row__meta"><span>Default XGBoost Baseline Accuracy</span><strong class="mono">86.45%</strong></div>
+              <div class="bar-track"><div class="bar-fill" style="--val: 86.45%;"></div></div>
+            </div>
+            <div class="bar-row" style="margin-block-start: 0.65rem;">
+              <div class="bar-row__meta"><span>Default XGBoost Baseline ROC-AUC</span><strong class="mono">82.33%</strong></div>
+              <div class="bar-track"><div class="bar-fill" style="--val: 82.33%;"></div></div>
+            </div>
+          `;
+          container.append(box);
+        }
+      },
+      distress: {
+        tag: "Python · scikit-learn · FastAPI · React · NLP",
+        title: "Distress Language Classifier",
+        overview: "End-to-end NLP pipeline on anonymised Dreaddit posts comparing TF-IDF Logistic Regression, calibrated Linear SVM, Random Forest, and Naive Bayes with calibration evaluation, abstention, and safeguards against diagnostic claims.",
+        highlights: [
+          "Compares four classical/linear NLP classifiers with probability calibration.",
+          "Implements confidence-based abstention to withhold uncertain predictions.",
+          "Surfaces token-level explanations while enforcing non-diagnostic safety boundaries."
+        ],
+        renderInteractive(container) {
+          const box = document.createElement("div");
+          box.className = "stat-tile";
+          box.innerHTML = `
+            <h3>Interactive Confidence-Based Abstention Simulator</h3>
+            <div class="field" style="margin-block: 0.75rem;">
+              <label for="abstain-slider">Minimum Confidence Threshold: <span id="abstain-val" class="mono">0.75</span></label>
+              <input id="abstain-slider" type="range" min="0.50" max="0.95" step="0.05" value="0.75" style="min-block-size: 36px; padding: 0;">
+            </div>
+            <p id="abstain-out" style="font-size: 0.9rem;" aria-live="polite"></p>
+          `;
+          const slider = box.querySelector("#abstain-slider");
+          const valEl = box.querySelector("#abstain-val");
+          const outEl = box.querySelector("#abstain-out");
+          const sampleScore = 0.72;
+          const update = () => {
+            const t = Number(slider.value);
+            valEl.textContent = t.toFixed(2);
+            if (sampleScore < t) {
+              outEl.textContent = `Sample calibrated confidence = ${sampleScore.toFixed(2)} (< ${t.toFixed(2)}): Model ABSTAINS and routes to neutral support resources (no diagnostic claim).`;
+            } else {
+              outEl.textContent = `Sample calibrated confidence = ${sampleScore.toFixed(2)} (≥ ${t.toFixed(2)}): Surfaces distress-language indicator with token-level explanation & non-diagnostic disclaimer.`;
+            }
+          };
+          update();
+          slider.addEventListener("input", update);
+          container.append(box);
+        }
+      },
+      astra: {
+        tag: "NASA Space Apps Challenge 2026 · React · FastAPI · SQLite",
+        title: "ASTRA-HEALTH",
+        overview: "Offline-capable astronaut health-monitoring prototype with trend visualisation, hazard monitoring, and risk assessment using Random Forest, Logistic Regression, and Decision Tree models validated via 5-fold cross-validation across 17 health-risk domains.",
+        highlights: [
+          "Designed for zero-connectivity/offline deep-space telemetry with local SQLite storage.",
+          "FastAPI inference layer serving 5-fold cross-validated ensemble & linear risk models.",
+          "React + Vite dashboard visualising trends, hazards, and multi-domain risk indicators."
+        ],
+        renderInteractive(container) {
+          const box = document.createElement("div");
+          box.className = "stat-tile";
+          box.innerHTML = `
+            <h3>Offline Telemetry Architecture</h3>
+            <p style="font-size: 0.92rem; margin-block-start: 0.4rem;">
+              <strong>Local SQLite Store → FastAPI Risk Engine (RF / LR / DT, 5-Fold CV) → 17 Health-Risk Domains → React + Vite Trend &amp; Hazard UI</strong>
+            </p>
+          `;
+          container.append(box);
+        }
+      },
+      mario: {
+        tag: "PyTorch · Stable-Baselines3 (PPO) · Gymnasium · OpenCV",
+        title: "Super Mario Bros. RL Agent",
+        overview: "Trains a CNN-based Proximal Policy Optimization (PPO) agent to play Super Mario Bros. directly from game frames using action-space reduction, frame preprocessing, checkpoints, and TensorBoard/OpenCV evaluation.",
+        highlights: [
+          "Reduced NES controller to 7 effective movement/jump actions.",
+          "Applied grayscale resizing, frame skipping, and 4-frame stacking to capture motion.",
+          "Trained for 100,000+ timesteps with checkpoints, TensorBoard logging, and Jupyter + OpenCV evaluation."
+        ],
+        renderInteractive(container) {
+          const box = document.createElement("div");
+          box.className = "stat-tile";
+          box.innerHTML = `
+            <h3>Frame Preprocessing &amp; Policy Loop</h3>
+            <p style="font-size: 0.92rem; margin-block-start: 0.4rem;">
+              <strong>Raw NES Frame → Grayscale &amp; Resize → Frame Skip → 4-Frame Stack → CNN Feature Extractor → PPO Policy (7 Actions) → 100,000+ Timestep Checkpoints</strong>
+            </p>
+          `;
+          container.append(box);
+        }
+      }
+    };
+
+    document.querySelectorAll("[data-open-project]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const p = PROJECTS[btn.dataset.openProject];
+        if (!p) return;
+        modalTag.textContent = p.tag;
+        modalTitle.textContent = p.title;
+        modalBody.replaceChildren();
+
+        const desc = document.createElement("p");
+        desc.textContent = p.overview;
+        modalBody.append(desc);
+
+        const ul = document.createElement("ul");
+        p.highlights.forEach((h) => {
+          const li = document.createElement("li");
+          li.textContent = h;
+          ul.append(li);
+        });
+        modalBody.append(ul);
+
+        p.renderInteractive(modalBody);
+        modal.showModal();
+      });
+    });
+  </script>
+</body>
+</html>

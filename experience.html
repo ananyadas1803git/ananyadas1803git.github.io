@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research &amp; Work Experience | Ananya Das</title>
+  <meta name="description" content="Research internships of Ananya Das at IIIT Nagpur (EEG Schizophrenia Detection) and Anveshan Foundation, IGDTUW (Diabetes Risk Prediction with TabDDPM & XGBoost).">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <div class="bg-grid-3d" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="./index.html">
+        <span class="brand__cube" aria-hidden="true">AD</span>
+        <span>Ananya Das</span>
+      </a>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">Home</a></li>
+          <li><a class="nav-link" href="./education.html">Education</a></li>
+          <li><a class="nav-link" href="./experience.html" aria-current="page">Experience</a></li>
+          <li><a class="nav-link" href="./projects.html">Projects</a></li>
+          <li><a class="nav-link" href="./resume.html">Resume</a></li>
+          <li><a class="nav-link" href="./connect.html">Connect</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button">Light Lab</button>
+        <button
+          id="nav-toggle"
+          class="icon-btn nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main container">
+    <section class="hero-stage" aria-labelledby="main-content">
+      <div>
+        <span class="eyebrow">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Research &amp; Industry Internships
+        </span>
+        <h1 id="main-content" tabindex="-1">
+          Work &amp; <span class="gradient-text">Research Experience</span>
+        </h1>
+        <p class="lead">
+          Hands-on machine learning research spanning multi-channel biomedical EEG diagnostics at IIIT Nagpur
+          and diffusion-augmented clinical risk modelling at Anveshan Foundation, IGDTUW.
+        </p>
+      </div>
+
+      <div class="canvas-card canvas-card--compact" aria-label="Interactive 3D EEG signal wave surface">
+        <canvas class="scene-3d" data-scene="wave" aria-hidden="true"></canvas>
+        <div class="canvas-hud">
+          <span class="canvas-hud__badge">3D Signal Manifold</span>
+          <button class="canvas-hud__btn" type="button" data-motion-toggle>Pause 3D Motion</button>
+        </div>
+        <div class="canvas-hud canvas-hud--bottom">
+          <span class="canvas-hud__badge">IIIT Nagpur · IGDTUW</span>
+          <span class="canvas-hud__badge">Drag to inspect</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="timeline-heading">
+      <h2 id="timeline-heading">Research Timeline</h2>
+      <div class="timeline card-3d-stage" style="margin-block-start: 1.5rem;">
+        <article class="timeline-item card-3d" data-reveal>
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem;">
+            <span class="tag tag--accent card-3d__layer-sm">November 2026 – Present</span>
+            <span class="tag tag--teal card-3d__layer-sm">Current Role</span>
+          </div>
+          <h3 class="card-3d__layer-md">Winter Research Intern — Indian Institute of Information Technology (IIIT) Nagpur</h3>
+          <p class="mono" style="font-size: 0.85rem; color: var(--accent-cyan);">
+            EEG Schizophrenia Detection · 16 Channels · 84 Subjects · 448 Features
+          </p>
+          <ul>
+            <li>Leading an EEG-based schizophrenia detection project using 16-channel EEG recordings from 84 subjects.</li>
+            <li>Built a biomedical ML pipeline extracting 448 features across time, frequency and entropy domains.</li>
+            <li>Designed leakage-aware, subject-level 5-fold GroupKFold validation to assess generalisation to unseen patients.</li>
+            <li>Achieved <strong>86.90% patient-level accuracy</strong> and <strong>93.3% recall</strong> with a tuned SVM using soft probability voting; XGBoost reached <strong>81.35% segment-level accuracy</strong> and <strong>0.8874 ROC-AUC</strong>.</li>
+            <li>Applied SHAP to analyse feature contributions and interpret model decisions.</li>
+          </ul>
+          <ul class="tag-list" role="list">
+            <li class="tag">SVM (Soft Voting)</li>
+            <li class="tag">XGBoost</li>
+            <li class="tag">5-Fold GroupKFold</li>
+            <li class="tag">SHAP</li>
+            <li class="tag">Biomedical Signal Processing</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item card-3d" data-reveal>
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem;">
+            <span class="tag tag--violet card-3d__layer-sm">June 2026 – July 2026</span>
+            <span class="tag tag--teal card-3d__layer-sm">Manuscript Under Review</span>
+          </div>
+          <h3 class="card-3d__layer-md">Machine Learning Intern — Anveshan Foundation, Indira Gandhi Delhi Technical University for Women</h3>
+          <p class="mono" style="font-size: 0.85rem; color: var(--accent-violet);">
+            Clinical Diabetes-Risk Prediction · TabDDPM · Metaheuristic Optimization
+          </p>
+          <ul>
+            <li>Built an end-to-end diabetes-risk prediction pipeline covering preprocessing, feature engineering and Recursive Feature Elimination (RFE).</li>
+            <li>Investigated class-imbalance handling with TabDDPM (diffusion-based), SMOTE and ADASYN.</li>
+            <li>Optimised an XGBoost classifier using Tuna Swarm and Honey Badger optimisation algorithms.</li>
+            <li>Applied SHAP for clinically interpretable predictions and authored a research manuscript (currently under review).</li>
+          </ul>
+          <ul class="tag-list" role="list">
+            <li class="tag">TabDDPM</li>
+            <li class="tag">SMOTE &amp; ADASYN</li>
+            <li class="tag">RFE</li>
+            <li class="tag">Tuna Swarm &amp; Honey Badger</li>
+            <li class="tag">XGBoost</li>
+            <li class="tag">SHAP</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="lab-heading">
+      <h2 id="lab-heading">Interactive Pipeline &amp; Benchmark Explorer</h2>
+      <p class="lead">Switch between my two research internships to inspect the exact pipeline stages and verified model metrics.</p>
+
+      <div class="filter-bar" role="group" aria-label="Select internship pipeline">
+        <button class="filter-pill" type="button" aria-pressed="true" data-exp="iiitn">IIIT Nagpur · EEG Pipeline</button>
+        <button class="filter-pill" type="button" aria-pressed="false" data-exp="igdtuw">Anveshan Foundation, IGDTUW · Diabetes Pipeline</button>
+      </div>
+
+      <div class="grid-2 card-3d-stage" data-reveal>
+        <article class="card-3d" aria-live="polite">
+          <span id="exp-org" class="tag tag--accent">IIIT Nagpur</span>
+          <h3 id="exp-stage-title">Pipeline Architecture</h3>
+          <ol id="exp-stages" style="display: grid; gap: 0.55rem; padding-inline-start: 1.2rem;"></ol>
+        </article>
+
+        <article class="card-3d" aria-live="polite">
+          <span class="tag tag--teal">Observed Evaluation Metrics</span>
+          <h3 id="exp-bench-title">EEG Model Benchmarks</h3>
+          <div id="exp-bars" style="display: grid; gap: 0.9rem;"></div>
+          <p id="exp-note" style="font-size: 0.88rem;"></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="methodology-heading">
+      <h2 id="methodology-heading">Research Rigor &amp; Methodology</h2>
+      <div style="display: grid; gap: 0.85rem; margin-block-start: 1.25rem;" data-reveal>
+        <details class="disclosure" open>
+          <summary>Why Subject-Level 5-Fold GroupKFold Matters in EEG ML</summary>
+          <p>
+            Splitting EEG segments randomly across train and test sets leaks subject-specific signal signatures into the validation fold,
+            inflating accuracy artificially. Grouping all segments by subject ID with 5-fold GroupKFold guarantees the model is evaluated
+            strictly on unseen patients.
+          </p>
+        </details>
+        <details class="disclosure">
+          <summary>Why Diffusion Augmentation (TabDDPM) &amp; SHAP for Clinical Tabular Data</summary>
+          <p>
+            Medical datasets frequently exhibit class imbalance. Comparing TabDDPM (tabular diffusion) against SMOTE and ADASYN alongside
+            RFE and metaheuristic XGBoost tuning improves minority-class representation, while SHAP ensures predictions remain transparent
+            and clinically auditable.
+          </p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <strong>Ananya Das</strong> · Bhubaneswar, India ·
+        <a href="mailto:ananya.das1803@gmail.com">ananya.das1803@gmail.com</a>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./education.html">Education</a></li>
+          <li><a href="./projects.html">Projects</a></li>
+          <li><a href="./resume.html">Resume</a></li>
+          <li><a href="./connect.html">Connect</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module">
+    const EXP_DATA = {
+      iiitn: {
+        org: "IIIT Nagpur · Nov 2026 – Present",
+        stageTitle: "EEG Schizophrenia Detection Pipeline",
+        stages: [
+          "Signal Ingestion: 16-channel EEG recordings across 84 subjects.",
+          "Multimodal Feature Engineering: 448 features spanning time, frequency, and entropy domains.",
+          "Leakage-Aware Splitting: Subject-level 5-fold GroupKFold cross-validation.",
+          "Classification & Voting: Tuned SVM with soft probability voting + XGBoost segment scoring.",
+          "Explainability: SHAP feature attribution across subjects and spectral bands."
+        ],
+        benchTitle: "EEG Validation Benchmarks",
+        bars: [
+          { label: "Tuned SVM (Patient-Level Recall)", value: "93.3%", pct: 93.3 },
+          { label: "XGBoost (Segment-Level ROC-AUC: 0.8874)", value: "88.74%", pct: 88.74 },
+          { label: "Tuned SVM (Patient-Level Accuracy)", value: "86.90%", pct: 86.9 },
+          { label: "XGBoost (Segment-Level Accuracy)", value: "81.35%", pct: 81.35 }
+        ],
+        note: "All metrics evaluated under leakage-aware subject-level 5-fold GroupKFold validation."
+      },
+      igdtuw: {
+        org: "Anveshan Foundation, IGDTUW · Jun – Jul 2026",
+        stageTitle: "Diabetes-Risk Prediction Pipeline",
+        stages: [
+          "Data Preprocessing & Feature Engineering on clinical and demographic features.",
+          "Feature Selection: Recursive Feature Elimination (RFE).",
+          "Class-Imbalance Benchmarking: TabDDPM (diffusion-based), SMOTE, and ADASYN.",
+          "Metaheuristic Tuning: XGBoost optimised with Tuna Swarm and Honey Badger algorithms.",
+          "Interpretability & Dissemination: SHAP explanations and manuscript (under review)."
+        ],
+        benchTitle: "Clinical Baseline & Optimization",
+        bars: [
+          { label: "Default XGBoost Baseline Accuracy", value: "86.45%", pct: 86.45 },
+          { label: "Default XGBoost Baseline ROC-AUC", value: "82.33%", pct: 82.33 }
+        ],
+        note: "Extended baseline with TabDDPM synthetic augmentation and hybrid Tuna Swarm + Honey Badger optimization; manuscript currently under review."
+      }
+    };
+
+    const expBtns = document.querySelectorAll("[data-exp]");
+    function renderExp(key) {
+      const d = EXP_DATA[key];
+      if (!d) return;
+      expBtns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.exp === key)));
+      document.getElementById("exp-org").textContent = d.org;
+      document.getElementById("exp-stage-title").textContent = d.stageTitle;
+      document.getElementById("exp-bench-title").textContent = d.benchTitle;
+      document.getElementById("exp-note").textContent = d.note;
+
+      const stagesEl = document.getElementById("exp-stages");
+      stagesEl.replaceChildren(
+        ...d.stages.map((txt) => {
+          const li = document.createElement("li");
+          li.textContent = txt;
+          return li;
+        })
+      );
+
+      const barsEl = document.getElementById("exp-bars");
+      barsEl.replaceChildren(
+        ...d.bars.map((bar) => {
+          const row = document.createElement("div");
+          row.className = "bar-row";
+          const meta = document.createElement("div");
+          meta.className = "bar-row__meta";
+          const lbl = document.createElement("span");
+          lbl.textContent = bar.label;
+          const val = document.createElement("strong");
+          val.className = "mono";
+          val.textContent = bar.value;
+          meta.append(lbl, val);
+
+          const track = document.createElement("div");
+          track.className = "bar-track";
+          const fill = document.createElement("div");
+          fill.className = "bar-fill";
+          fill.style.setProperty("--val", `${bar.pct}%`);
+          track.append(fill);
+
+          row.append(meta, track);
+          return row;
+        })
+      );
+    }
+
+    renderExp("iiitn");
+    expBtns.forEach((b) => b.addEventListener("click", () => renderExp(b.dataset.exp)));
+  </script>
+</body>
+</html>

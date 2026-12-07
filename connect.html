@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect | Ananya Das</title>
+  <meta name="description" content="Connect with Ananya Das — email, phone, LinkedIn, GitHub, and interactive research inquiry composer.">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <div class="bg-grid-3d" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="./index.html">
+        <span class="brand__cube" aria-hidden="true">AD</span>
+        <span>Ananya Das</span>
+      </a>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">Home</a></li>
+          <li><a class="nav-link" href="./education.html">Education</a></li>
+          <li><a class="nav-link" href="./experience.html">Experience</a></li>
+          <li><a class="nav-link" href="./projects.html">Projects</a></li>
+          <li><a class="nav-link" href="./resume.html">Resume</a></li>
+          <li><a class="nav-link" href="./connect.html" aria-current="page">Connect</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button">Light Lab</button>
+        <button
+          id="nav-toggle"
+          class="icon-btn nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main container">
+    <section class="hero-stage" aria-labelledby="main-content">
+      <div>
+        <span class="eyebrow">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Bhubaneswar, India · Open to Research &amp; ML Roles
+        </span>
+        <h1 id="main-content" tabindex="-1">
+          Let’s <span class="gradient-text">Connect</span> &amp; Collaborate
+        </h1>
+        <p class="lead">
+          Reach out for machine learning research collaborations, healthcare AI projects, internships, or engineering opportunities.
+        </p>
+      </div>
+
+      <div class="canvas-card canvas-card--compact" aria-label="Interactive 3D globe pinpointing Bhubaneswar, India">
+        <canvas class="scene-3d" data-scene="globe" aria-hidden="true"></canvas>
+        <div class="canvas-hud">
+          <span class="canvas-hud__badge">3D Coordinate Globe</span>
+          <button class="canvas-hud__btn" type="button" data-motion-toggle>Pause 3D Motion</button>
+        </div>
+        <div class="canvas-hud canvas-hud--bottom">
+          <span class="canvas-hud__badge">Bhubaneswar, India</span>
+          <span class="canvas-hud__badge">Drag to spin globe</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="channels-heading">
+      <h2 id="channels-heading">Direct Channels</h2>
+      <div class="grid-2 card-3d-stage" style="margin-block-start: 1.25rem;" data-reveal>
+        <article class="card-3d">
+          <span class="tag tag--accent card-3d__layer-sm">Email</span>
+          <h3 class="card-3d__layer-md">ananya.das1803@gmail.com</h3>
+          <p>Best for research inquiries, academic collaborations, and internship opportunities.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="mailto:ananya.das1803@gmail.com">Send Email</a>
+            <button class="btn btn--secondary" type="button" data-copy="ananya.das1803@gmail.com">Copy Email</button>
+          </div>
+        </article>
+
+        <article class="card-3d">
+          <span class="tag tag--teal card-3d__layer-sm">Phone</span>
+          <h3 class="card-3d__layer-md">+91 7735834488</h3>
+          <p>Available for scheduled calls and academic/internship interviews (IST).</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="tel:+917735834488">Call Directly</a>
+            <button class="btn btn--secondary" type="button" data-copy="+91 7735834488">Copy Number</button>
+          </div>
+        </article>
+
+        <article class="card-3d">
+          <span class="tag tag--violet card-3d__layer-sm">LinkedIn</span>
+          <h3 class="card-3d__layer-md">ananya-das-516583333</h3>
+          <p>Connect for professional updates, research milestones, and academic networking.</p>
+          <div class="btn-row">
+            <a class="btn btn--secondary" href="https://www.linkedin.com/in/ananya-das-516583333" target="_blank" rel="noopener noreferrer">
+              Open LinkedIn Profile
+            </a>
+          </div>
+        </article>
+
+        <article class="card-3d">
+          <span class="tag tag--accent card-3d__layer-sm">GitHub</span>
+          <h3 class="card-3d__layer-md">ananyadas1803git</h3>
+          <p>Explore repositories, ML pipelines, Super Mario Bros. PPO RL agent, and open-source code.</p>
+          <div class="btn-row">
+            <a class="btn btn--secondary" href="https://github.com/ananyadas1803git" target="_blank" rel="noopener noreferrer">
+              Open GitHub Profile
+            </a>
+          </div>
+        </article>
+      </div>
+      <p id="copy-status" class="status-banner" role="status" aria-live="polite" hidden style="margin-block-start: 1rem;"></p>
+    </section>
+
+    <section class="section" aria-labelledby="composer-heading">
+      <h2 id="composer-heading">Interactive Message Composer</h2>
+      <p class="lead">
+        Compose your message below. Since this portfolio runs purely on GitHub Pages, submitting validates your note and prepares
+        an email draft (plus a one-click clipboard copy).
+      </p>
+
+      <div class="card-3d-stage" data-reveal>
+        <div class="card-3d">
+          <form id="connect-form" class="form-stack" novalidate aria-labelledby="composer-heading">
+            <div class="field">
+              <label for="sender-name">Full name <span aria-hidden="true">*</span></label>
+              <input
+                id="sender-name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+                aria-describedby="name-err"
+              >
+              <span id="name-err" class="error-msg" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="sender-email">Email address <span aria-hidden="true">*</span></label>
+              <span id="email-hint" class="hint">Used only so Ananya can reply to you.</span>
+              <input
+                id="sender-email"
+                name="email"
+                type="email"
+                inputmode="email"
+                autocomplete="email"
+                autocorrect="off"
+                autocapitalize="none"
+                spellcheck="false"
+                required
+                aria-describedby="email-hint email-err"
+              >
+              <span id="email-err" class="error-msg" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="topic">Topic</label>
+              <select id="topic" name="topic">
+                <option value="Research Collaboration">Research Collaboration (Biomedical AI / XAI)</option>
+                <option value="Internship / ML Role">Internship / ML Engineering Opportunity</option>
+                <option value="Project Question">Question about a Project</option>
+                <option value="General Hello">General Hello</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message-body">Message <span aria-hidden="true">*</span></label>
+              <span id="msg-hint" class="hint">Minimum 10 characters.</span>
+              <textarea
+                id="message-body"
+                name="message"
+                minlength="10"
+                required
+                aria-describedby="msg-hint msg-err"
+              ></textarea>
+              <span id="msg-err" class="error-msg" aria-live="polite"></span>
+            </div>
+
+            <div class="btn-row">
+              <button class="btn btn--primary" type="submit">Prepare Email Draft</button>
+              <button id="copy-draft-btn" class="btn btn--secondary" type="button">Copy Draft to Clipboard</button>
+            </div>
+
+            <div id="form-status" class="status-banner" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <strong>Ananya Das</strong> · Bhubaneswar, India ·
+        <a href="mailto:ananya.das1803@gmail.com">ananya.das1803@gmail.com</a>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./education.html">Education</a></li>
+          <li><a href="./experience.html">Experience</a></li>
+          <li><a href="./projects.html">Projects</a></li>
+          <li><a href="./resume.html">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module">
+    const copyStatus = document.getElementById("copy-status");
+    document.querySelectorAll("[data-copy]").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const value = btn.dataset.copy;
+        try {
+          await navigator.clipboard.writeText(value);
+          copyStatus.hidden = false;
+          copyStatus.textContent = `Copied "${value}" to clipboard.`;
+        } catch {
+          copyStatus.hidden = false;
+          copyStatus.textContent = `Copy manually: ${value}`;
+        }
+      });
+    });
+
+    const form = document.getElementById("connect-form");
+    const statusBox = document.getElementById("form-status");
+    const copyDraftBtn = document.getElementById("copy-draft-btn");
+
+    const fields = [
+      {
+        input: document.getElementById("sender-name"),
+        err: document.getElementById("name-err"),
+        msg: "Please enter your name."
+      },
+      {
+        input: document.getElementById("sender-email"),
+        err: document.getElementById("email-err"),
+        msg: "Please enter a valid email address."
+      },
+      {
+        input: document.getElementById("message-body"),
+        err: document.getElementById("msg-err"),
+        msg: "Please write a message of at least 10 characters."
+      }
+    ];
+
+    function validateField(f) {
+      const valid = f.input.checkValidity();
+      if (!valid) {
+        f.input.setAttribute("aria-invalid", "true");
+        f.err.textContent = f.msg;
+      } else {
+        f.input.removeAttribute("aria-invalid");
+        f.err.textContent = "";
+      }
+      return valid;
+    }
+
+    fields.forEach((f) => {
+      let touched = false;
+      f.input.addEventListener("blur", () => {
+        if (f.input.value.length > 0 || touched) {
+          touched = true;
+          validateField(f);
+        }
+      });
+      f.input.addEventListener("input", () => {
+        touched = true;
+        if (f.input.hasAttribute("aria-invalid") && f.input.checkValidity()) {
+          f.input.removeAttribute("aria-invalid");
+          f.err.textContent = "";
+        }
+      });
+    });
+
+    function buildFormattedDraft() {
+      const data = new FormData(form);
+      const name = String(data.get("name") || "").trim();
+      const email = String(data.get("email") || "").trim();
+      const topic = String(data.get("topic") || "").trim();
+      const message = String(data.get("message") || "").trim();
+      const subject = `[Portfolio] ${topic} — ${name}`;
+      const body = `Hi Ananya,\n\n${message}\n\nBest regards,\n${name}\n(${email})`;
+      return { subject, body };
+    }
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      let firstInvalid = null;
+      fields.forEach((f) => {
+        const ok = validateField(f);
+        if (!ok && !firstInvalid) firstInvalid = f.input;
+      });
+      if (firstInvalid) {
+        firstInvalid.focus();
+        return;
+      }
+
+      const { subject, body } = buildFormattedDraft();
+      const mailto = `mailto:ananya.das1803@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      statusBox.hidden = false;
+      statusBox.textContent = "Email draft ready! Opening your mail client…";
+      window.location.href = mailto;
+    });
+
+    copyDraftBtn.addEventListener("click", async () => {
+      let firstInvalid = null;
+      fields.forEach((f) => {
+        const ok = validateField(f);
+        if (!ok && !firstInvalid) firstInvalid = f.input;
+      });
+      if (firstInvalid) {
+        firstInvalid.focus();
+        return;
+      }
+      const { subject, body } = buildFormattedDraft();
+      try {
+        await navigator.clipboard.writeText(`To: ananya.das1803@gmail.com\nSubject: ${subject}\n\n${body}`);
+        statusBox.hidden = false;
+        statusBox.textContent = "Formatted email draft copied to clipboard.";
+      } catch {
+        statusBox.hidden = false;
+        statusBox.textContent = "Draft prepared. Use 'Prepare Email Draft' to open your email app.";
+      }
+    });
+  </script>
+</body>
+</html>

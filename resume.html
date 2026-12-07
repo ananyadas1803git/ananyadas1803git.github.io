@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume &amp; Download | Ananya Das</title>
+  <meta name="description" content="View and download Ananya Das's resume as a single-page PDF, print-ready sheet, or plain-text summary.">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <div class="bg-grid-3d" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="./index.html">
+        <span class="brand__cube" aria-hidden="true">AD</span>
+        <span>Ananya Das</span>
+      </a>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">Home</a></li>
+          <li><a class="nav-link" href="./education.html">Education</a></li>
+          <li><a class="nav-link" href="./experience.html">Experience</a></li>
+          <li><a class="nav-link" href="./projects.html">Projects</a></li>
+          <li><a class="nav-link" href="./resume.html" aria-current="page">Resume</a></li>
+          <li><a class="nav-link" href="./connect.html">Connect</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button">Light Lab</button>
+        <button
+          id="nav-toggle"
+          class="icon-btn nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main container">
+    <section class="hero-stage no-print" aria-labelledby="main-content">
+      <div>
+        <span class="eyebrow">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Single-Page Academic &amp; ML CV
+        </span>
+        <h1 id="main-content" tabindex="-1">
+          Resume <span class="gradient-text">Studio &amp; Download</span>
+        </h1>
+        <p class="lead">
+          Download the official 1-page PDF resume, open it in a browser PDF viewer, print directly from this page, or focus specific sections interactively below.
+        </p>
+
+        <div class="btn-row">
+          <a class="btn btn--primary" href="./assets/Ananya_Das_Resume.pdf" download="Ananya_Das_Resume.pdf">
+            Download Resume (PDF)
+          </a>
+          <a class="btn btn--secondary" href="./assets/Ananya_Das_Resume.pdf" target="_blank" rel="noopener noreferrer">
+            Open PDF in New Tab
+          </a>
+          <button id="print-resume-btn" class="btn btn--ghost" type="button">Print / Save PDF</button>
+        </div>
+      </div>
+
+      <div class="canvas-card canvas-card--compact" aria-label="Interactive 3D stacked resume layers">
+        <canvas class="scene-3d" data-scene="layers" aria-hidden="true"></canvas>
+        <div class="canvas-hud">
+          <span class="canvas-hud__badge">3D Document Planes</span>
+          <button class="canvas-hud__btn" type="button" data-motion-toggle>Pause 3D Motion</button>
+        </div>
+        <div class="canvas-hud canvas-hud--bottom">
+          <span class="canvas-hud__badge">A4 Single-Page PDF</span>
+          <span class="canvas-hud__badge">Drag to inspect</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="preview-heading">
+      <div class="no-print" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem;">
+        <h2 id="preview-heading">Interactive Resume Preview</h2>
+        <button id="copy-resume-btn" class="btn btn--secondary" type="button">Copy Plain-Text Resume</button>
+      </div>
+
+      <div class="filter-bar no-print" role="group" aria-label="Filter resume sections">
+        <button class="filter-pill" type="button" aria-pressed="true" data-sec="all">Full Resume</button>
+        <button class="filter-pill" type="button" aria-pressed="false" data-sec="summary">Summary &amp; Education</button>
+        <button class="filter-pill" type="button" aria-pressed="false" data-sec="experience">Experience</button>
+        <button class="filter-pill" type="button" aria-pressed="false" data-sec="projects">Projects</button>
+        <button class="filter-pill" type="button" aria-pressed="false" data-sec="skills">Skills &amp; Activities</button>
+      </div>
+
+      <p id="resume-status" class="status-banner no-print" role="status" aria-live="polite" hidden style="margin-block-end: 1rem;"></p>
+
+      <div class="card-3d-stage" data-reveal>
+        <article class="resume-sheet" id="resume-sheet">
+          <header style="text-align: center;">
+            <h2 style="font-size: 1.7rem; letter-spacing: 0.04em; color: #0f172a;">ANANYA DAS</h2>
+            <p class="resume-sheet__muted" style="font-size: 0.92rem; margin-block-start: 0.25rem;">
+              Bhubaneswar, India | ananya.das1803@gmail.com | +91 7735834488<br>
+              linkedin.com/in/ananya-das-516583333 | github.com/ananyadas1803git
+            </p>
+          </header>
+
+          <div class="resume-sheet__section" data-resume-sec="summary">
+            <h2>Research Summary</h2>
+            <p>
+              Undergraduate Computer Science researcher interested in Machine Learning and its applications in healthcare and biomedical
+              signal processing. Experienced in developing predictive ML pipelines, EEG-based analysis, deep learning, synthetic data
+              augmentation and explainable AI. Interested in developing reliable, interpretable and generalisable machine learning approaches
+              for biomedical and real-world research problems.
+            </p>
+          </div>
+
+          <div class="resume-sheet__section" data-resume-sec="summary">
+            <h2>Education</h2>
+            <p><strong>Silicon University, Bhubaneswar, India</strong> | B.Tech in Computer Science &amp; Engineering | 2024–2028 | CGPA: 8.56/10</p>
+            <p class="resume-sheet__muted"><em>Relevant Coursework:</em> Artificial Intelligence &amp; Machine Learning, Data Mining and Data Warehousing, Database Management Systems, Python and SQL.</p>
+          </div>
+
+          <div class="resume-sheet__section" data-resume-sec="experience">
+            <h2>Research Experience</h2>
+            <div>
+              <p><strong>Winter Research Intern | Indian Institute of Information Technology (IIIT) Nagpur</strong> — <em>November 2026 – Present</em></p>
+              <ul>
+                <li>Leading an EEG-based schizophrenia detection project using 16-channel EEG recordings from 84 subjects.</li>
+                <li>Built a biomedical ML pipeline extracting 448 features across time, frequency and entropy domains.</li>
+                <li>Designed leakage-aware, subject-level 5-fold GroupKFold validation to assess generalisation to unseen patients.</li>
+                <li>Achieved 86.90% patient-level accuracy and 93.3% recall with a tuned SVM using soft probability voting; XGBoost reached 81.35% segment-level accuracy and 0.8874 ROC-AUC.</li>
+                <li>Applied SHAP to analyse feature contributions and interpret model decisions.</li>
+              </ul>
+            </div>
+            <div style="margin-block-start: 0.75rem;">
+              <p><strong>Machine Learning Intern | Anveshan Foundation, Indira Gandhi Delhi Technical University for Women</strong> — <em>June 2026 – July 2026</em></p>
+              <ul>
+                <li>Built an end-to-end diabetes-risk prediction pipeline covering preprocessing, feature engineering and Recursive Feature Elimination (RFE).</li>
+                <li>Investigated class-imbalance handling with TabDDPM (diffusion-based), SMOTE and ADASYN.</li>
+                <li>Optimised an XGBoost classifier using Tuna Swarm and Honey Badger optimisation algorithms.</li>
+                <li>Applied SHAP for clinically interpretable predictions and authored a research manuscript (currently under review).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="resume-sheet__section" data-resume-sec="projects">
+            <h2>Selected Research Projects</h2>
+            <p><strong>EEG Schizophrenia Detection System</strong> — <em>Biomedical Signal Processing | Machine Learning | Explainable AI</em></p>
+            <ul>
+              <li>Extracted 448 multimodal biomarkers from 16-channel EEG (84 subjects) across time, frequency and entropy domains.</li>
+              <li>Used leak-free, subject-level 5-fold GroupKFold validation; tuned SVM with soft voting reached 86.90% patient-level accuracy and 93.3% recall.</li>
+              <li>Used SHAP to identify which features drive predictions.</li>
+            </ul>
+
+            <p><strong>Diffusion-Augmented Hybrid Optimisation Model for Diabetes Prediction</strong> — <em>Python | XGBoost | TabDDPM | SHAP</em></p>
+            <ul>
+              <li>Benchmarked Logistic Regression, Random Forest, SVM and XGBoost on clinical and demographic features; default XGBoost baseline achieved 86.45% accuracy and 82.33% ROC-AUC.</li>
+              <li>Explored synthetic data augmentation and hybrid metaheuristic optimisation; built a Streamlit demo interface. Manuscript under review.</li>
+            </ul>
+
+            <p><strong>Distress Language Classifier</strong> — <em>Python | scikit-learn | FastAPI | React | NLP</em></p>
+            <ul>
+              <li>Built an end-to-end NLP pipeline on anonymised Dreaddit posts, comparing TF-IDF Logistic Regression, calibrated Linear SVM, Random Forest and Naive Bayes.</li>
+              <li>Evaluated calibration; implemented confidence-based abstention and token-level explanations, with safeguards against diagnostic claims.</li>
+            </ul>
+
+            <p><strong>ASTRA-HEALTH | NASA Space Apps Challenge 2026</strong> — <em>React | Vite | FastAPI | SQLite | scikit-learn</em></p>
+            <ul>
+              <li>Offline-capable astronaut health-monitoring prototype with trend visualisation, hazard monitoring and risk assessment.</li>
+              <li>Random Forest, Logistic Regression and Decision Tree models with 5-fold cross-validation across 17 health-risk domains.</li>
+            </ul>
+
+            <p><strong>Super Mario Bros. RL Agent | GitHub</strong> — <em>Python | PyTorch | Stable-Baselines3 (PPO) | Gymnasium | gym-super-mario-bros | nes-py | OpenCV | TensorBoard</em></p>
+            <ul>
+              <li>Built a reinforcement learning pipeline that trains a CNN-based PPO agent to play Super Mario Bros. from game frames; reduced the controller to 7 actions and used grayscale resizing, frame skipping and 4-frame stacking to capture motion.</li>
+              <li>Trained for 100,000+ timesteps with checkpoints and TensorBoard logging, then evaluated the saved model with Jupyter and OpenCV visualizations.</li>
+            </ul>
+          </div>
+
+          <div class="resume-sheet__section" data-resume-sec="skills">
+            <h2>Technical Skills</h2>
+            <p><strong>Programming Languages:</strong> Python, C, Java, SQL</p>
+            <p><strong>Machine Learning:</strong> Supervised and Unsupervised Learning, XGBoost, SVM, Ensemble Methods, Feature Selection, Model Calibration, Cross-Validation, Reinforcement Learning (PPO)</p>
+            <p><strong>Deep Learning:</strong> PyTorch, Artificial Neural Networks, Convolutional Neural Networks, Recurrent Neural Networks</p>
+            <p><strong>LLMs &amp; Generative AI:</strong> Large Language Models (LLMs), Retrieval-Augmented Generation (RAG)</p>
+            <p><strong>Explainable AI:</strong> SHAP &nbsp;|&nbsp; <strong>Data Science:</strong> NumPy, Pandas</p>
+            <p><strong>Tools &amp; Platforms:</strong> Git, GitHub, Jupyter Notebook, Google Colab, Streamlit &nbsp;|&nbsp; <strong>Databases:</strong> MySQL, PostgreSQL</p>
+          </div>
+
+          <div class="resume-sheet__section" data-resume-sec="skills">
+            <h2>Certifications &amp; Activities</h2>
+            <ul>
+              <li>AI using RAG – Syllogistek Systems Pvt. Ltd. (2026)</li>
+              <li>Core Member, IEEE Student Branch, Silicon University; Writer and Graphic Designer, Silicon University Publication Cell</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <strong>Ananya Das</strong> · Bhubaneswar, India ·
+        <a href="mailto:ananya.das1803@gmail.com">ananya.das1803@gmail.com</a>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./education.html">Education</a></li>
+          <li><a href="./experience.html">Experience</a></li>
+          <li><a href="./projects.html">Projects</a></li>
+          <li><a href="./connect.html">Connect</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module">
+    const secButtons = document.querySelectorAll("[data-sec]");
+    const sections = document.querySelectorAll("[data-resume-sec]");
+    secButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.sec;
+        secButtons.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+        sections.forEach((sec) => {
+          sec.hidden = target !== "all" && sec.dataset.resumeSec !== target;
+        });
+      });
+    });
+
+    document.getElementById("print-resume-btn")?.addEventListener("click", () => {
+      sections.forEach((s) => { s.hidden = false; });
+      window.print();
+    });
+
+    const status = document.getElementById("resume-status");
+    document.getElementById("copy-resume-btn")?.addEventListener("click", async () => {
+      const text = document.getElementById("resume-sheet").innerText;
+      try {
+        await navigator.clipboard.writeText(text);
+        status.hidden = false;
+        status.textContent = "Full resume text copied to clipboard.";
+      } catch {
+        status.hidden = false;
+        status.textContent = "Use the Download Resume (PDF) button above to save the PDF.";
+      }
+    });
+  </script>
+</body>
+</html>
